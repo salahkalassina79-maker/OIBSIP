@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="converter">
+      <h1>Temperature Converter</h1>
+      <p class="intro">Type a number, choose a unit, then press Convert.</p>
+
+      <label for="value">Temperature</label>
+      <input
+        type="text"
+        id="value"
+        inputmode="decimal"
+        placeholder="Enter temperature"
+        autocomplete="off"
+      />
+
+      <label for="unit">Convert from</label>
+      <select id="unit">
+        <option value="C">Celsius (°C)</option>
+        <option value="F">Fahrenheit (°F)</option>
+        <option value="K">Kelvin (K)</option>
+      </select>
+
+      <button type="button" id="convert">Convert</button>
+
+      <p id="error" role="alert"></p>
+
+      <div class="results" aria-live="polite">
+        <div class="result-box">
+          <span class="result-label">Celsius</span>
+          <span class="result-value" id="result-c">-</span>
+        </div>
+        <div class="result-box">
+          <span class="result-label">Fahrenheit</span>
+          <span class="result-value" id="result-f">-</span>
+        </div>
+        <div class="result-box">
+          <span class="result-label">Kelvin</span>
+          <span class="result-value" id="result-k">-</span>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
